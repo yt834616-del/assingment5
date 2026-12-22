@@ -1,59 +1,70 @@
-# FesdLab5
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+# Assignment 5 – Angular Product Ordering System
 
-## Development server
+## Project Description
+This project is an Online Product Catalog and Ordering System built using Angular, TypeScript, and Tailwind CSS.
 
-To start a local development server, run:
+Users can select products, enter their name, change product quantity, and view the order summary with the total price.
+
+## Technologies Used
+- Angular
+- TypeScript
+- Tailwind CSS v4
+- HTML
+- CSS
+
+## Project Features
+1. Display a list of products.
+2. Enter customer name.
+3. Select a product.
+4. Change product quantity.
+5. Calculate the total price automatically.
+6. Display the order summary.
+
+## Project Structure
+
+src/
+  app/
+    components/
+      product-catalog/
+      order-configurator/
+      order-summary/
+    models/
+      product.model.ts
+    app.ts
+    app.html
+    app.css
+  index.html
+  main.ts
+  styles.css
+
+## Installation
+
+Install project dependencies:
+
+```bash
+npm install
+```
+
+## Run the Project
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open your browser:
 
-## Code scaffolding
+http://localhost:4200
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Example Calculation
 
-```bash
-ng generate component component-name
-```
+Product: Mechanical Keyboard
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Unit Price: 2490 THB
 
-```bash
-ng generate --help
-```
+Quantity: 3
 
-## Building
+Total Price: 7470 THB
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Author
+Student Assignment – Assignment 5

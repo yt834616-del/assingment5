@@ -1,0 +1,12 @@
+
+:host {
+  display: block;
+}
+
+button {
+  transition: all 0.2s ease;
+}
+
+button:active {
+  transform: scale(0.97);
+}
